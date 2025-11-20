@@ -1,0 +1,58 @@
+export const campaignList = [
+  {
+    id: 0,
+    src: "/dirRi.png",
+    title: "Rumah Besar Jakarta",
+    price: 1140000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 1,
+    src: "/haripendidikan.png",
+    title: "Rumah Besar Jakarta",
+    price: 650000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 2,
+    src: "/mainbonze.png",
+    title: "Rumah Besar Jakarta",
+    price: 1450000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 3,
+    src: "/pngtree-modern-twibbon-design-png-image_4296518.png",
+    title: "Rumah Besar Jakarta",
+    price: 678000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 4,
+    src: "/pngtree-twibbon-frame-foto-latar-belakang-png-image_8435032.png",
+    title: "Rumah Besar Jakarta",
+    price: 650000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 5,
+    src: "/mainbonze.png",
+    title: "Rumah Besar Jakarta",
+    price: 1000000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 6,
+    src: "/haripendidikan.png",
+    title: "Rumah Besar Jakarta",
+    price: 4800000000,
+    kota_kab: "Jakarta Selatan",
+  },
+  {
+    id: 7,
+    src: "/pngtree-twibbon-frame-foto-latar-belakang-png-image_8435032.png",
+    title: "Rumah Besar Jakarta",
+    price: 580000000,
+    kota_kab: "Jakarta Selatan",
+  },
+];
